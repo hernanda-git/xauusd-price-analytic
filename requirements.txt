@@ -1,0 +1,7 @@
+MetaTrader5>=5.0.45
+feedparser>=6.0.11
+httpx>=0.27.0
+pandas>=2.2.0
+numpy>=1.26.0
+APScheduler>=3.10.4
+python-dotenv>=1.0.1
